@@ -1,4 +1,4 @@
-## Localization docs:
+## Pri tradukado:
  - https://mozilla-l10n.github.io/styleguides/eo/
 
 ## Vortaroj, Terminaroj kaj aliaj Serĉo-motoroj:
